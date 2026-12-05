@@ -2,8 +2,10 @@
 
 ![Problems Solved](https://img.shields.io/badge/Problems%20Solved-181-yellow)
 ![Python](https://img.shields.io/badge/Python-3.8+-yellow)
-![Daily Commits](https://img.shields.io/badge/Daily%20Commits-Yes-brightgreen)
+![Commit Activity](https://img.shields.io/github/commit-activity/m/nabibit/LeetCode-Solutions-Python?label=Commit%20Activity&color=brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-orange)
+![Last Updated](https://img.shields.io/github/last-commit/nabibit/LeetCode-Solutions-Python?label=Last%20Updated&color=brightgreen)
+
 
 A curated collection of LeetCode problems solved in Python, with a focus on **clean code**, **optimal approaches**, and **detailed complexity analysis**. Updated daily as part of my commitment to consistent practice.
 
@@ -321,8 +323,6 @@ Easy: 54
 Medium: 85
 
 Hard: 42
-
-Last updated: Daily  
 
 ---
 
@@ -646,7 +646,7 @@ Last updated: Daily
 ### Clone the repository
 
 ```bash
-git clone https://github.com/bcyberly/LeetCode-Solutions-Python.git
+git clone https://github.com/nabibit/LeetCode-Solutions-Python.git
 cd LeetCode-Solutions-Python
 ```
 ### Run any solution locally
